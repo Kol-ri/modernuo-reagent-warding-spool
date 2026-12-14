@@ -12,9 +12,23 @@ Tailors craft a **reagent warding spool**. Double-click it in your backpack and 
 
 ## Recipe
 
-Tailoring, *Miscellaneous* menu: skill 90 (guaranteed at 115), 10 cloth plus 10 each of
-black pearl, bloodmoss, garlic, ginseng, mandrake root, nightshade, sulfurous ash and spider's silk.
-Always normal quality.
+You need Tailoring 90 or higher (it's guaranteed at 115). 
+| Material Required | Quantity |
+|---|---|
+| Cloth | 10 | 
+| Black Pearl | 10 | 
+| Bloodmoss | 10 | 
+| Garlic | 10 | 
+| Ginseng | 10 | 
+| Mandrake Root | 10 | 
+| Nightshade | 10 | 
+| Sulfurous Ash | 10 | 
+| Spider's Silk | 10 | 
+
+Double-click a sewing kit and open Miscellaneous.
+Pick reagent warding spool.
+
+To use it, double-click the spool and target an exceptional piece of clothing or armour in your pack (not a shield). That piece gets 20% LRC.
 
 ## Install
 
