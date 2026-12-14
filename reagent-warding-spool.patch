@@ -1,0 +1,33 @@
+diff --git a/Projects/UOContent/Engines/Craft/DefTailoring.cs b/Projects/UOContent/Engines/Craft/DefTailoring.cs
+index 423896f..3ba98dc 100644
+--- a/Projects/UOContent/Engines/Craft/DefTailoring.cs
++++ b/Projects/UOContent/Engines/Craft/DefTailoring.cs
+@@ -261,6 +261,28 @@ public override void InitCraftList()
+ 
+         AddCraft(typeof(OilCloth), 1015283, 1041498, 74.6, 99.6, typeof(Cloth), 1044286, 1, 1044287);
+ 
++        // Custom: Reagent Warding Spool (20% LRC enchant for exceptional clothing/armor)
++        index = AddCraft(
++            typeof(ReagentWardingSpool),
++            1015283, // Miscellaneous
++            "reagent warding spool",
++            90.0,
++            115.0,
++            typeof(Cloth),
++            1044286,
++            10,
++            1044287
++        );
++        AddRes(index, typeof(BlackPearl), 1044353, 10, "You do not have enough reagents.");
++        AddRes(index, typeof(Bloodmoss), 1044354, 10, "You do not have enough reagents.");
++        AddRes(index, typeof(Garlic), 1044355, 10, "You do not have enough reagents.");
++        AddRes(index, typeof(Ginseng), 1044356, 10, "You do not have enough reagents.");
++        AddRes(index, typeof(MandrakeRoot), 1044357, 10, "You do not have enough reagents.");
++        AddRes(index, typeof(Nightshade), 1044358, 10, "You do not have enough reagents.");
++        AddRes(index, typeof(SulfurousAsh), 1044359, 10, "You do not have enough reagents.");
++        AddRes(index, typeof(SpidersSilk), 1044360, 10, "You do not have enough reagents.");
++        ForceNonExceptional(index);
++
+         if (Core.SE)
+         {
+             index = AddCraft(typeof(GozaMatEastDeed), 1015283, 1030404, 55.0, 80.0, typeof(Cloth), 1044286, 25, 1044287);
